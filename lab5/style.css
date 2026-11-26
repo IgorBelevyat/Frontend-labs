@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#info-form {
+    width: 400px;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    padding: 4px;
+}
+
+.form-row label {
+    width: 100px;
+}
+
+.form-row input {
+    flex: 1;
+    padding: 6px;
+    border: 1px solid #999999;
+}
+
+.form-row.invalid {
+    background-color: #ffd6d6;
+}
+
+.form-row.invalid input {
+    border-color: #d00000;
+}
+
+#grid {
+    border-collapse: collapse;
+}
+
+#grid td {
+    width: 45px;
+    height: 40px;
+    border: 1px solid #333333;
+    text-align: center;
+    font-weight: bold;
+    user-select: none;
+}
+
+#grid .variant-cell {
+    cursor: pointer;
+}
