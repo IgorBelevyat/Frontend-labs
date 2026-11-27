@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.toolbar {
+    text-align: center;
+}
+
+#load-button {
+    padding: 8px 20px;
+    font-size: 16px;
+}
+
+#users {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.card {
+    width: 220px;
+    padding: 10px;
+    border: 1px solid #999999;
+    overflow-wrap: anywhere;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+}
